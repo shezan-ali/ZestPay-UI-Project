@@ -342,6 +342,12 @@ body::before {
 .nav-links a:hover {
   color: var(--text-main);
 }
+@media (max-width: 450px) {
+  .nav .btn {
+    padding: 2px;
+    font-size: .5rem;
+  }
+}
 @media (max-width: 640px) {
   .nav .btn {
     padding: 6px 12px;
@@ -649,7 +655,11 @@ h2 {
 .pos {
   color: var(--accent-green-ink);
 }
-
+@media (max-width:450px){
+  .carousel-card-gap .card {
+    width: 350px;
+  }
+}
 /* ========== 8. CHECKOUT ========== */
 .checkout {
   display: grid;
