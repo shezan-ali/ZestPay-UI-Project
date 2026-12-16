@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>ZestPay – Invoicing and instant payments for freelancers</title>
+    <meta
+      name="claude:search"
+      content="Marketing landing page for ZestPay, a fictional invoicing and instant payment tool for freelancers and small agencies. Shows a hero with a live invoice card, a fee comparison, a one-page client checkout and a trust footer. Clean light Swiss-minimal fintech design, similar to Stripe or Wise landing pages."
+    />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===== STICKY NAVBAR ===== -->
+    <header class="nav">
+      <div class="header">
+        <ul class="ul">
+          <li class="li1">
+            <a class="brand" href="#top" aria-label="ZestPay home">
+              <div class="brand-div">
+                <svg
+                  width="32"
+                  height="32"
+                  viewBox="0 0 32 32"
+                  aria-hidden="true"
+                >
+                  <rect width="32" height="32" rx="8" fill="#10B981" />
+                  <path
+                    d="M9.5 10h13v3.2L14 20h8.5v2h-13v-3.2L18 12H9.5z"
+                    fill="#fff"
+                  />
+                </svg>
+                ZestPay
+              </div>
+            </a>
+          </li>
+          <li class="li2">
+            <nav aria-label="Primary">
+              <ul class="nav-links">
+                <li class="hide-tablet"><a href="#how">How it Works</a></li>
+                <li class="hide-tablet"><a href="#fees">Zero Fees</a></li>
+                <li class="hide-tablet">
+                  <a href="#checkout"
+                    ><span class="checkout-span"></span> Live Checkout</a
+                  >
+                </li>
+              </ul>
+            </nav>
+            <a href="#checkout" class="show-tablet btn btn-secondry btn-sm">
+              <span class="checkout-span"></span>
+              Live Checkout
+            </a>
+            <a class="btn btn-secondry btn-sm" href="#checkout">
+              Create Free Invoice
+            </a>
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <main id="top">
+      <div class="main">
+        <!-- ===== HERO ===== -->
+        <section class="hero">
+          <div class="wrap hero-grid">
+            <div>
+              <h1>Get paid 3x faster with zero awkward follow-ups</h1>
+              <p class="lead">
+                Send an invoice your client can pay in one tap. Money lands in
+                your account the moment they do, with no chasing and no waiting.
+              </p>
+              <a class="btn btn-primary" href="#checkout"
+                >Send Your First Invoice</a
+              >
+              <p class="micro">No credit card required • Instant payouts</p>
+            </div>
+
+            <div class="showcase">
+              <article class="invoice" aria-label="Invoice preview">
+                <div class="inv-head">
+                  <span class="inv-id">#INV-2026-089</span>
+                  <span class="pill">Due Today</span>
+                </div>
+                <div class="inv-content">
+                  <div class="billed">
+                    <span class="label">Billed to</span>
+                    <strong>Acme Studio</strong>
+                  </div>
+                  <ul class="lines">
+                    <li>
+                      <span>UI Design Sprint</span
+                      ><span class="mono">$850.00</span>
+                    </li>
+                    <li>
+                      <span>Responsive HTML/CSS</span
+                      ><span class="mono">$400.00</span>
+                    </li>
+                  </ul>
+                  <div class="total">
+                    <span class="label">Total due</span
+                    ><span class="mono">$1,250.00</span>
+                  </div>
+                </div>
+              </article>
+              <div class="toast" role="status">
+                <i aria-hidden="true">✓</i> Paid via Apple Pay in 12s
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===== HOW IT WORKS ===== -->
+        <section id="how" style="padding-top: 0">
+          <div class="wrap">
+            <div class="sec-head">
+              <h2>From invoice to payout in three steps</h2>
+            </div>
+            <div class="show-laptop carousel-breakout">
+              <div
+                class="carousel"
+                style="--min-padding: 0px; --carousel-gap: 8px"
+              >
+                <div class="carousel-scroll">
+                  <ol class="steps carousel-card-gap">
+                    <li class="carousel-card">
+                      <h3>Create your invoice</h3>
+                      <p>
+                        Add line items and a client email. Your invoice is ready
+                        in under a minute.
+                      </p>
+                    </li>
+                    <li class="carousel-card">
+                      <h3>Client pays in one tap</h3>
+                      <p>
+                        They open a secure link and pay with Apple Pay, Google
+                        Pay or a card.
+                      </p>
+                    </li>
+                    <li class="carousel-card">
+                      <h3>Money arrives instantly</h3>
+                      <p>
+                        Funds reach your bank right away, and the invoice marks
+                        itself as paid.
+                      </p>
+                    </li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+            <ol class="steps steps-1 hide-laptop">
+              <li>
+                <h3>Create your invoice</h3>
+                <p>
+                  Add line items and a client email. Your invoice is ready in
+                  under a minute.
+                </p>
+              </li>
+              <li>
+                <h3>Client pays in one tap</h3>
+                <p>
+                  They open a secure link and pay with Apple Pay, Google Pay or
+                  a card.
+                </p>
+              </li>
+              <li>
+                <h3>Money arrives instantly</h3>
+                <p>
+                  Funds reach your bank right away, and the invoice marks itself
+                  as paid.
+                </p>
+              </li>
+            </ol>
+          </div>
+        </section>
+
+        <!-- ===== FEE COMPARISON ===== -->
+        <section id="fees" style="padding-top: 0">
+          <div class="wrap">
+            <div class="sec-head">
+              <h2>See what a $1,000.00 payment really costs</h2>
+              <p>
+                Same client, same invoice. Only one of these keeps your whole
+                fee.
+              </p>
+            </div>
+            <div class="hide-laptop compare">
+              <article class="card">
+                <h3>Traditional platforms</h3>
+                <ul class="rows">
+                  <li>
+                    <span>Client pays</span><span class="mono">$1,000.00</span>
+                  </li>
+                  <li>
+                    <span>Platform fee (~3.5%)</span
+                    ><span class="mono neg">−$35.00</span>
+                  </li>
+                  <li>
+                    <span>Payout time</span><span class="mono">3 days</span>
+                  </li>
+                </ul>
+                <span class="end">
+                  <span>You receive</span><span class="mono">$965.00</span>
+                </span>
+              </article>
+              <article class="card win">
+                <h3>ZestPay <span class="pill">Best value</span></h3>
+                <ul class="rows">
+                  <li>
+                    <span>Client pays</span><span class="mono">$1,000.00</span>
+                  </li>
+                  <li>
+                    <span>Platform fee</span><span class="mono pos">$0.00</span>
+                  </li>
+                  <li>
+                    <span>Payout time</span
+                    ><span class="mono pos">Instant</span>
+                  </li>
+                </ul>
+                <span class="end">
+                  <span>You receive</span
+                  ><span class="mono pos">$1,000.00</span>
+                </span>
+              </article>
+            </div>
+            <div class="show-laptop compare carousel-breakout">
+              <div
+                class="carousel"
+                style="--min-padding: 0px; --carousel-gap: 8px"
+              >
+                <div class="carousel-scroll">
+                  <div class="carousel-card-gap">
+                    <article class="card carousel-card">
+                      <h3>Traditional platforms</h3>
+                      <ul class="rows">
+                        <li>
+                          <span>Client pays</span
+                          ><span class="mono">$1,000.00</span>
+                        </li>
+                        <li>
+                          <span>Platform fee (~3.5%)</span
+                          ><span class="mono neg">−$35.00</span>
+                        </li>
+                        <li>
+                          <span>Payout time</span
+                          ><span class="mono">3 days</span>
+                        </li>
+                      </ul>
+                      <span class="end">
+                        <span>You receive</span
+                        ><span class="mono">$965.00</span>
+                      </span>
+                    </article>
+                    <article class="card win carousel-card">
+                      <h3>ZestPay <span class="pill">Best value</span></h3>
+                      <ul class="rows">
+                        <li>
+                          <span>Client pays</span
+                          ><span class="mono">$1,000.00</span>
+                        </li>
+                        <li>
+                          <span>Platform fee</span
+                          ><span class="mono pos">$0.00</span>
+                        </li>
+                        <li>
+                          <span>Payout time</span
+                          ><span class="mono pos">Instant</span>
+                        </li>
+                      </ul>
+                      <span class="end">
+                        <span>You receive</span
+                        ><span class="mono pos">$1,000.00</span>
+                      </span>
+                    </article>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===== CLIENT CHECKOUT ===== -->
+        <section id="checkout" style="padding-top: 0">
+          <div class="wrap">
+            <div class="sec-head">
+              <h2>The checkout your clients will actually finish</h2>
+              <p>
+                One page, no account, no sign-up. This is what Acme Studio sees.
+              </p>
+            </div>
+            <div class="checkout">
+              <!-- Left: invoice summary -->
+              <div class="co-summary">
+                <div class="freelancer">
+                  <span class="avatar" aria-hidden="true">MR</span>
+                  <div>
+                    <strong>Maya Rivera</strong>
+                    <small>
+                      Verified freelancer
+                      <span
+                        class="pill"
+                        style="
+                          padding: 1px 8px;
+                          font-size: 0.72rem;
+                          margin-left: 4px;
+                        "
+                      >
+                        ✓ Verified
+                      </span>
+                    </small>
+                  </div>
+                </div>
+                <div class="amount">
+                  <span class="amount-due">
+                    Invoice #INV-2026-089 • Amount due
+                  </span>
+                  <span class="big mono">$1,250.00</span>
+                </div>
+                <ul class="sum">
+                  <li>
+                    <span>UI Design Sprint</span>
+                    <span class="mono">$850.00</span>
+                  </li>
+                  <li>
+                    <span>Responsive HTML/CSS</span>
+                    <span class="mono">$400.00</span>
+                  </li>
+                  <li class="sub">
+                    <span>Subtotal</span><span class="mono">$1,250.00</span>
+                  </li>
+                  <li class="sub">
+                    <span>Tax (0%)</span><span class="mono">$0.00</span>
+                  </li>
+                  <li class="final">
+                    <span>Total</span><span class="mono">$1,250.00</span>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Right: payment -->
+              <div class="co-pay">
+                <div class="express">
+                  <button type="button" class="btn btn-dark">
+                    <span class="logo">Pay with Apple Pay</span>
+                  </button>
+                  <button type="button" class="btn btn-dark light">
+                    <span class="logo">Pay with Google Pay</span>
+                  </button>
+                </div>
+                <div class="divider">or pay with card</div>
+                <form action="#checkout">
+                  <div class="field">
+                    <label for="name">Cardholder name</label>
+                    <input
+                      id="name"
+                      type="text"
+                      autocomplete="cc-name"
+                      placeholder="Jordan Lee"
+                    />
+                  </div>
+                  <div class="field">
+                    <label for="num">Card number</label>
+                    <input
+                      id="num"
+                      class="mono"
+                      type="text"
+                      inputmode="numeric"
+                      autocomplete="cc-number"
+                      placeholder="4242 4242 4242 4242"
+                    />
+                  </div>
+                  <div class="two">
+                    <div class="field">
+                      <label for="exp">Expiry</label>
+                      <input
+                        id="exp"
+                        class="mono"
+                        type="text"
+                        inputmode="numeric"
+                        autocomplete="cc-exp"
+                        placeholder="MM / YY"
+                      />
+                    </div>
+                    <div class="field">
+                      <label for="cvc">CVC</label>
+                      <input
+                        id="cvc"
+                        class="mono"
+                        type="text"
+                        inputmode="numeric"
+                        autocomplete="cc-csc"
+                        placeholder="123"
+                      />
+                    </div>
+                  </div>
+                  <button type="submit" class="btn btn-primary">
+                    Pay $1,250.00 Now
+                  </button>
+                  <p class="secure">
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      aria-hidden="true"
+                    >
+                      <rect x="4" y="11" width="16" height="10" rx="2" />
+                      <path d="M8 11V7a4 4 0 018 0v4" />
+                    </svg>
+                    256-bit SSL Encrypted
+                  </p>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- ===== TRUST & FOOTER ===== -->
+    <footer>
+      <div class="Footer">
+        <div class="footer">
+          <div class="badges">
+            <span class="badge"
+              ><svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z" />
+                <path d="M9 12l2 2 4-4" />
+              </svg>
+              PCI-DSS Level 1
+            </span>
+            <span class="badge">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <rect x="4" y="11" width="16" height="10" rx="2" />
+                <path d="M8 11V7a4 4 0 018 0v4" />
+              </svg>
+              256-Bit Encryption
+            </span>
+            <span class="badge">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <path d="M13 2L4 14h7l-1 8 9-12h-7z" />
+              </svg>
+              Instant Settlement
+            </span>
+          </div>
+          <div class="foot-grid">
+            <div>
+              <a class="brand" href="#top">
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 32 32"
+                  aria-hidden="true"
+                >
+                  <rect width="32" height="32" rx="8" fill="#10B981" />
+                  <path
+                    d="M9.5 10h13v3.2L14 20h8.5v2h-13v-3.2L18 12H9.5z"
+                    fill="#fff"
+                  />
+                </svg>
+                ZestPay
+              </a>
+              <p>
+                Invoicing and instant payments for freelancers and small
+                agencies.
+              </p>
+            </div>
+            <nav aria-label="Product">
+              <h3>Product</h3>
+              <ul>
+                <li><a href="#how">How it Works</a></li>
+                <li><a href="#fees">Zero Fees</a></li>
+                <li><a href="#checkout">Live Checkout</a></li>
+              </ul>
+            </nav>
+            <nav aria-label="Company">
+              <h3>Company</h3>
+              <ul>
+                <li><a href="#top">About</a></li>
+                <li><a href="#top">Security</a></li>
+                <li><a href="#top">Contact</a></li>
+              </ul>
+            </nav>
+          </div>
+          <div class="foot-legal">
+          <p class="legal">
+            © 2026 ZestPay. Demo design, not a real payment service.
+          </p>
+        </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
